@@ -187,6 +187,7 @@ img {
         padding: 0;
         text-align: center;
         white-space: nowrap;
+    
     }
 
 
@@ -208,7 +209,7 @@ img {
 
     header button {
         position: static;
-        margin: 0;
+        margin: 19PX;
     }
 
     section {
